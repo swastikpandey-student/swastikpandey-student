@@ -18,9 +18,30 @@
 ## Research Vision & Standards
 Dedicated academic workspace for **Swastik Pandey** (`swastikpandey-student`), separate from general-purpose engineering on [SwastikPandey1024](https://github.com/SwastikPandey1024). Repositories here prioritize **inspectability**, **determinism** (pinned environments, seeds, and baselines), and **long-term legibility**.
 
-```mermaid
 flowchart LR
     A["Literature & Specs"] --> B["Hypothesis & Scope"]
     B --> C["Controlled Code"]
     C --> D["Ablations & Audits"]
     D --> E["Artifacts & Notes"]
+
+---
+
+## Research Pillars & Target Artifacts
+
+| Pillar | Core Inquiries | Planned Artifacts |
+| :--- | :--- | :--- |
+| **Systems & Runtime Engineering** | Concurrency, scheduling, I/O paths, memory hierarchy, profiling overhead | Instrumented harnesses, flamegraphs, hardware-aware benchmarks |
+| **Experimental Algorithmics** | Asymptotic vs. wall-clock trade-offs, adversarial inputs, numerical stability | Reference implementations, fuzzers, scaling curves |
+| **Trustworthy & Reproducible AI/ML** | Data leakage, distribution shift, calibration, evaluation validity | Audit scripts, deterministic eval configs, error taxonomies |
+| **Scholarly Writing & Synthesis** | Literature matrices, derivation walkthroughs, research memos | Annotated notes, BibTeX bundles, essays on Substack |
+
+---
+
+## Repository Taxonomy & Artifact Standards
+
+```text
+swastikpandey-student/
+├── coursework-labs/           # Departmental labs, proofs & verified solutions
+├── benchmark-harnesses/       # Controlled runners, configs & metric schemas
+├── literature-syntheses/      # Paper notes, claims matrices & open questions
+└── research-prototypes/       # Hypotheses, ablations & documented null results
