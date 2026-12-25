@@ -18,6 +18,7 @@
 ## Research Vision & Standards
 Dedicated academic workspace for **Swastik Pandey** (`swastikpandey-student`), separate from general-purpose engineering on [SwastikPandey1024](https://github.com/SwastikPandey1024). Repositories here prioritize **inspectability**, **determinism** (pinned environments, seeds, and baselines), and **long-term legibility**.
 
+```mermaid
 flowchart LR
     A["Literature & Specs"] --> B["Hypothesis & Scope"]
     B --> C["Controlled Code"]
