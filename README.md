@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**swastikpandey-student/swastikpandey-student** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Swastik Pandey (`he/him`)
+### Department of Information Technology & Engineering (IET) · DDU Gorakhpur University
 
-Here are some ideas to get you started:
+[![Portfolio](https://img.shields.io/badge/Portfolio-Active-0F172A?style=for-the-badge)](https://portfolio.swastikpandey1024.workers.dev/)
+[![Substack](https://img.shields.io/badge/Essays-Substack-FF6719?style=for-the-badge)](https://substack.com/@swastikpandey004)
+[![Main GitHub](https://img.shields.io/badge/Engineering-SwastikPandey1024-181717?style=for-the-badge)](https://github.com/SwastikPandey1024)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/swastik-pandey-a02719297/)
+[![Email](https://img.shields.io/badge/Academic_Mail-ddugu.ac.in-2563EB?style=for-the-badge)](mailto:swastikpand.student@ddugu.ac.in)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Academic & Research Hub — Reproducible Systems, Benchmarks, Formal Notes & Scholarly Artifacts*
+
+</div>
+
+---
+
+## Research Vision & Standards
+Dedicated academic workspace for **Swastik Pandey** (`swastikpandey-student`), separate from general-purpose engineering on [SwastikPandey1024](https://github.com/SwastikPandey1024). Repositories here prioritize **inspectability**, **determinism** (pinned environments, seeds, and baselines), and **long-term legibility**.
+
+```mermaid
+flowchart LR
+    A["Literature & Specs"] --> B["Hypothesis & Scope"]
+    B --> C["Controlled Code"]
+    C --> D["Ablations & Audits"]
+    D --> E["Artifacts & Notes"]
