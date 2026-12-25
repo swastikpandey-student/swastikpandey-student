@@ -24,7 +24,7 @@ flowchart LR
     B --> C["Controlled Code"]
     C --> D["Ablations & Audits"]
     D --> E["Artifacts & Notes"]
-
+```
 ---
 
 ## Research Pillars & Target Artifacts
